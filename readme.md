@@ -18,7 +18,7 @@ Scripts for NYC property tax escrow payments:
 ## Setup
 
 ```
-pip install pandas openpyxl pdfplumber requests truststore python-dotenv playwright
+pip install -r requirements.txt
 playwright install chromium
 ```
 
